@@ -1,0 +1,9 @@
+.agents
+.claude
+.cursor
+.devin
+node_modules/
+.env
+.env.*
+.env.example
+/dev.db
